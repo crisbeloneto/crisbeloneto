@@ -13,15 +13,15 @@
 [![committers.top badge](https://user-badge.committers.top/angola/crisbeloneto.svg)](https://user-badge.committers.top/angola/crisbeloneto)
 
 <div align="left">  
-<!--
 <img src="https://github-readme-stats.vercel.app/api?username=crisbeloneto&show_icons=true&count_private=false&locale=en&theme=dark" alt="crisbeloneto's GitHub Stats" />
--->
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=crisbeloneto&show_icons=true&count_private=false&locale=en&theme=dark&include_all_commits=false&hide_border=true&bg_color=0d1117" alt="crisbeloneto's GitHub Stats"/>
-
 <!--
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=crisbeloneto&show_icons=true&locale=en&layout=compact&theme=dark" alt="crisbeloneto's Top Langs" />
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=crisbeloneto&show_icons=true&count_private=false&locale=en&theme=dark&include_all_commits=false&hide_border=true&bg_color=0d1117" alt="crisbeloneto's GitHub Stats"/>
 -->
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=crisbeloneto&show_icons=true&locale=en&layout=compact&theme=dark" alt="crisbeloneto's Top Langs" />
+<!--
 <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=crisbeloneto&show_icons=true&locale=en&layout=compact&theme=dark&hide_border=true&bg_color=0d1117" alt="crisbeloneto's Top Langs"/>
+-->
 </div>
 
 <h3 align="left">Languages, Tools and Frameworks 🛠️</h3>
